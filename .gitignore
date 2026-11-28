@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+env/
+envs/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/git t
